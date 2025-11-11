@@ -1,5 +1,5 @@
 {
-  "name": "@isaacphi/mcp-gdrive",
+  "name": "@iflow-mcp/mcp-gdrive",
   "version": "0.2.0",
   "description": "MCP server for interacting with Google Drive and Sheets",
   "license": "MIT",
